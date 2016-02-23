@@ -8,6 +8,7 @@ Cервис статей.
 Создание, редактирование, удаление, чтение.
 
 ![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr1.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr5.png)
 ![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr4.png)
 ***
 
