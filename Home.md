@@ -7,14 +7,14 @@ Cервис статей.
 Выведение общим списком, сортировка небольшая.
 Создание, редактирование, удаление, чтение.
 
-![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr1.png)
-![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr5.png)
-![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr4.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/pr1.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/pr5.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/pr4.png)
 ***
 
 Регистрация, авторизация валидация серверная и клиентская.
-![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr3.png)
-![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/Pr2.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/pr3.png)
+![](https://github.com/alexItakov/crud_article_store/blob/master/PREVIEW/pr2.png)
 
 ***
 
